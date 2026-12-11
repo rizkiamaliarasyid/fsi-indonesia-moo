@@ -1,0 +1,21 @@
+{
+  "E1": {
+    "n": 2570,
+    "fold": 3,
+    "juara": "elasticnet",
+    "model_dipakai": "elasticnet",
+    "rmse": 4.0045
+  },
+  "E3": {
+    "n": 136,
+    "fold": 2,
+    "juara": "persistence",
+    "model_dipakai": "mlp",
+    "rmse": 2.1617
+  },
+  "E2": {
+    "terbaik": "elasticnet",
+    "spearman": 0.9509,
+    "pearson": 0.9788
+  }
+}

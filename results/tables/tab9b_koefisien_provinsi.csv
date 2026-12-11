@@ -1,0 +1,17 @@
+fitur,label,koefisien,abs_koefisien
+ikp,IKP tahun t,-0.499194,0.499194
+stunting_balita,Stunting balita (%),-0.427199,0.427199
+puso_padi,Rasio puso padi (%),-0.360576,0.360576
+rasio_tenaga_kesehatan_kepadatan,Rasio tenaga kesehatan,-0.279235,0.279235
+ikp_delta1,Perubahan IKP t−1→t,-0.277346,0.277346
+pangsa_pengeluaran_pangan_tinggi,Pangsa pengeluaran pangan >65%,0.168576,0.168576
+ikp_lag2,IKP t−2,0.145504,0.145504
+rt_tanpa_akses_air_bersih,RT tanpa air bersih (%),0.099899,0.099899
+puso_jagung,Rasio puso jagung (%),-0.088115,0.088115
+rls_perempuan_15plus,Lama sekolah perempuan 15+,0.079558,0.079558
+rt_tanpa_akses_listrik,RT tanpa listrik (%),0.048619,0.048619
+angka_harapan_hidup,Angka harapan hidup,0.048018,0.048018
+penduduk_miskin,Penduduk miskin (%),0.037661,0.037661
+ikp_lag2_kosong,[penanda kosong] IKP t−2,0.029437,0.029437
+ikp_lag1,IKP t−1,-0.0,0.0
+ikp_pct_tahun,Persentil IKP dalam tahun,0.0,0.0

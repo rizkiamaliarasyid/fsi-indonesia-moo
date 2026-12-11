@@ -1,0 +1,14 @@
+fitur,label,shap_mean_abs,arah_asosiasi,perm_importance,perm_std,shap_share_persen
+ikp_delta1,Perubahan IKP t−1→t,0.841787,-0.791154,0.694791,0.033758,29.55
+ikp_pct_tahun,Persentil IKP dalam tahun,0.302772,-0.755088,0.165571,0.004049,10.63
+is_kota,Wilayah kota,0.293163,0.757779,0.133553,0.003828,10.29
+ikp,IKP tahun t,0.246941,-0.607236,0.174722,0.004386,8.67
+ikp_lag2,IKP t−2,0.233222,0.61861,0.154979,0.003838,8.19
+ketersediaan_kosong,[penanda kosong] Indeks ketersediaan,0.201246,0.770282,0.070504,0.005747,7.07
+keterjangkauan,Indeks keterjangkauan,0.187839,-0.420014,0.165179,0.008815,6.59
+pemanfaatan,Indeks pemanfaatan,0.172985,-0.561546,0.117446,0.003091,6.07
+ikp_lag1,IKP t−1,0.170171,0.120715,0.187375,0.006905,5.97
+ketersediaan,Indeks ketersediaan,0.162433,0.185742,0.121901,0.0042,5.7
+ikp_lag2_kosong,[penanda kosong] IKP t−2,0.012923,-0.254315,0.003951,0.000489,0.45
+keterjangkauan_kosong,[penanda kosong] Indeks keterjangkauan,0.012353,-0.235712,0.00358,0.000419,0.43
+pemanfaatan_kosong,[penanda kosong] Indeks pemanfaatan,0.010604,-0.335883,0.003431,0.000374,0.37

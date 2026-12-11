@@ -1,0 +1,29 @@
+{
+  "rho_mlp_vs_persistensi": 0.9975553857906798,
+  "rho_mlp_vs_aktual": 0.9899159663865545,
+  "rho_persistensi_vs_aktual": 0.9859434682964094,
+  "maks_selisih_risiko": 0.05882352941176472,
+  "n_prov_risiko_geser_ge1": 10,
+  "n_prov_risiko_geser_ge3": 0,
+  "maks_geser_peringkat_risiko": 2,
+  "n_skenario": 12,
+  "n_runs_per_algo": 15,
+  "perbaikan_f1_median_mlp": 4.512657484948589,
+  "perbaikan_f1_median_persistensi": 4.197054695053696,
+  "perbaikan_f1_rentang_mlp": [
+    0.4660765571507603,
+    7.461713698700301
+  ],
+  "perbaikan_f1_rentang_persistensi": [
+    0.4020529536999743,
+    9.100997497574731
+  ],
+  "selisih_perbaikan_f1_maks": 3.2698588313057426,
+  "wilcoxon_p_perbaikan_f1": 0.5693359375,
+  "l1_alokasi_median": 0.0884984812344452,
+  "l1_alokasi_maks": 0.1525836977614436,
+  "rho_alokasi_min": 0.4783804430863254,
+  "n_skenario_dengan_geser_ge3": 12,
+  "maks_geser_peringkat_alokasi": 24,
+  "durasi_menit": 17.2
+}

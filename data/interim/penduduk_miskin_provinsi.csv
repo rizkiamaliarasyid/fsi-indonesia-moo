@@ -1,0 +1,171 @@
+kode_prov,nama_prov,tahun,nilai
+11,Aceh,2019,15.32
+12,Sumatera Utara,2019,8.83
+13,Sumatera Barat,2019,6.42
+14,Riau,2019,7.08
+15,Jambi,2019,7.6
+16,Sumatera Selatan,2019,12.71
+17,Bengkulu,2019,15.23
+18,Lampung,2019,12.62
+19,Kepulauan Bangka Belitung,2019,4.62
+21,Kepulauan Riau,2019,5.9
+31,DKI Jakarta,2019,3.47
+32,Jawa Barat,2019,6.91
+33,Jawa Tengah,2019,10.8
+34,DI Yogyakarta,2019,11.7
+35,Jawa Timur,2019,10.37
+36,Banten,2019,5.09
+51,Bali,2019,3.79
+52,Nusa Tenggara Barat,2019,14.56
+53,Nusa Tenggara Timur,2019,21.09
+61,Kalimantan Barat,2019,7.49
+62,Kalimantan Tengah,2019,4.98
+63,Kalimantan Selatan,2019,4.55
+64,Kalimantan Timur,2019,5.94
+65,Kalimantan Utara,2019,6.63
+71,Sulawesi Utara,2019,7.66
+72,Sulawesi Tengah,2019,13.48
+73,Sulawesi Selatan,2019,8.69
+74,Sulawesi Tenggara,2019,11.24
+75,Gorontalo,2019,15.52
+76,Sulawesi Barat,2019,11.02
+81,Maluku,2019,17.69
+82,Maluku Utara,2019,6.77
+91,Papua,2019,27.53
+92,Papua Barat,2019,22.17
+11,Aceh,2020,14.99
+12,Sumatera Utara,2020,8.75
+13,Sumatera Barat,2020,6.28
+14,Riau,2020,6.82
+15,Jambi,2020,7.58
+16,Sumatera Selatan,2020,12.66
+17,Bengkulu,2020,15.03
+18,Lampung,2020,12.34
+19,Kepulauan Bangka Belitung,2020,4.53
+21,Kepulauan Riau,2020,5.92
+31,DKI Jakarta,2020,4.53
+32,Jawa Barat,2020,7.88
+33,Jawa Tengah,2020,11.41
+34,DI Yogyakarta,2020,12.28
+35,Jawa Timur,2020,11.09
+36,Banten,2020,5.92
+51,Bali,2020,3.78
+52,Nusa Tenggara Barat,2020,13.97
+53,Nusa Tenggara Timur,2020,20.9
+61,Kalimantan Barat,2020,7.17
+62,Kalimantan Tengah,2020,4.82
+63,Kalimantan Selatan,2020,4.38
+64,Kalimantan Timur,2020,6.1
+65,Kalimantan Utara,2020,6.8
+71,Sulawesi Utara,2020,7.62
+72,Sulawesi Tengah,2020,12.92
+73,Sulawesi Selatan,2020,8.72
+74,Sulawesi Tenggara,2020,11.0
+75,Gorontalo,2020,15.22
+76,Sulawesi Barat,2020,10.87
+81,Maluku,2020,17.44
+82,Maluku Utara,2020,6.78
+91,Papua,2020,26.64
+92,Papua Barat,2020,21.37
+11,Aceh,2021,15.33
+12,Sumatera Utara,2021,9.01
+13,Sumatera Barat,2021,6.63
+14,Riau,2021,7.12
+15,Jambi,2021,8.09
+16,Sumatera Selatan,2021,12.84
+17,Bengkulu,2021,15.22
+18,Lampung,2021,12.62
+19,Kepulauan Bangka Belitung,2021,4.9
+21,Kepulauan Riau,2021,6.12
+31,DKI Jakarta,2021,4.72
+32,Jawa Barat,2021,8.4
+33,Jawa Tengah,2021,11.79
+34,DI Yogyakarta,2021,12.8
+35,Jawa Timur,2021,11.4
+36,Banten,2021,6.66
+51,Bali,2021,4.53
+52,Nusa Tenggara Barat,2021,14.14
+53,Nusa Tenggara Timur,2021,20.99
+61,Kalimantan Barat,2021,7.15
+62,Kalimantan Tengah,2021,5.16
+63,Kalimantan Selatan,2021,4.83
+64,Kalimantan Timur,2021,6.54
+65,Kalimantan Utara,2021,7.36
+71,Sulawesi Utara,2021,7.77
+72,Sulawesi Tengah,2021,13.0
+73,Sulawesi Selatan,2021,8.78
+74,Sulawesi Tenggara,2021,11.66
+75,Gorontalo,2021,15.61
+76,Sulawesi Barat,2021,11.29
+81,Maluku,2021,17.87
+82,Maluku Utara,2021,6.89
+91,Papua,2021,26.86
+92,Papua Barat,2021,21.84
+11,Aceh,2022,14.64
+12,Sumatera Utara,2022,8.42
+13,Sumatera Barat,2022,5.92
+14,Riau,2022,6.78
+15,Jambi,2022,7.62
+16,Sumatera Selatan,2022,11.9
+17,Bengkulu,2022,14.62
+18,Lampung,2022,11.57
+19,Kepulauan Bangka Belitung,2022,4.45
+21,Kepulauan Riau,2022,6.24
+31,DKI Jakarta,2022,4.69
+32,Jawa Barat,2022,8.06
+33,Jawa Tengah,2022,10.93
+34,DI Yogyakarta,2022,11.34
+35,Jawa Timur,2022,10.38
+36,Banten,2022,6.16
+51,Bali,2022,4.57
+52,Nusa Tenggara Barat,2022,13.68
+53,Nusa Tenggara Timur,2022,20.05
+61,Kalimantan Barat,2022,6.73
+62,Kalimantan Tengah,2022,5.28
+63,Kalimantan Selatan,2022,4.49
+64,Kalimantan Timur,2022,6.31
+65,Kalimantan Utara,2022,6.77
+71,Sulawesi Utara,2022,7.28
+72,Sulawesi Tengah,2022,12.33
+73,Sulawesi Selatan,2022,8.63
+74,Sulawesi Tenggara,2022,11.17
+75,Gorontalo,2022,15.42
+76,Sulawesi Barat,2022,11.75
+81,Maluku,2022,15.97
+82,Maluku Utara,2022,6.23
+91,Papua,2022,26.56
+92,Papua Barat,2022,21.33
+11,Aceh,2023,14.45
+12,Sumatera Utara,2023,8.15
+13,Sumatera Barat,2023,5.95
+14,Riau,2023,6.68
+15,Jambi,2023,7.58
+16,Sumatera Selatan,2023,11.78
+17,Bengkulu,2023,14.04
+18,Lampung,2023,11.11
+19,Kepulauan Bangka Belitung,2023,4.52
+21,Kepulauan Riau,2023,5.69
+31,DKI Jakarta,2023,4.44
+32,Jawa Barat,2023,7.62
+33,Jawa Tengah,2023,10.77
+34,DI Yogyakarta,2023,11.04
+35,Jawa Timur,2023,10.35
+36,Banten,2023,6.17
+51,Bali,2023,4.25
+52,Nusa Tenggara Barat,2023,13.85
+53,Nusa Tenggara Timur,2023,19.96
+61,Kalimantan Barat,2023,6.71
+62,Kalimantan Tengah,2023,5.11
+63,Kalimantan Selatan,2023,4.29
+64,Kalimantan Timur,2023,6.11
+65,Kalimantan Utara,2023,6.45
+71,Sulawesi Utara,2023,7.38
+72,Sulawesi Tengah,2023,12.41
+73,Sulawesi Selatan,2023,8.7
+74,Sulawesi Tenggara,2023,11.43
+75,Gorontalo,2023,15.15
+76,Sulawesi Barat,2023,11.49
+81,Maluku,2023,16.42
+82,Maluku Utara,2023,6.46
+91,Papua,2023,26.03
+92,Papua Barat,2023,20.49

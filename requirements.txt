@@ -1,0 +1,13 @@
+# Tested with Python 3.13 on Windows 11.
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.0
+xgboost==3.4.1
+lightgbm==4.7.0
+shap==0.52.0
+pymoo==0.6.2
+joblib==1.6.0
+matplotlib==3.11.1
+pdfplumber==0.11.10
+pymupdf==1.28.2

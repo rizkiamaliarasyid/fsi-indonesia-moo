@@ -1,0 +1,39 @@
+kode_prov,nama_prov,nama_prov_en,region,prov_induk,tahun_terbentuk
+11,Aceh,Aceh,Sumatera,11,1956
+12,Sumatera Utara,North Sumatra,Sumatera,12,1948
+13,Sumatera Barat,West Sumatra,Sumatera,13,1957
+14,Riau,Riau,Sumatera,14,1957
+15,Jambi,Jambi,Sumatera,15,1957
+16,Sumatera Selatan,South Sumatra,Sumatera,16,1946
+17,Bengkulu,Bengkulu,Sumatera,17,1967
+18,Lampung,Lampung,Sumatera,18,1964
+19,Kepulauan Bangka Belitung,Bangka Belitung Islands,Sumatera,19,2000
+21,Kepulauan Riau,Riau Islands,Sumatera,21,2002
+31,DKI Jakarta,Jakarta,Jawa-Bali,31,1959
+32,Jawa Barat,West Java,Jawa-Bali,32,1950
+33,Jawa Tengah,Central Java,Jawa-Bali,33,1950
+34,DI Yogyakarta,Yogyakarta,Jawa-Bali,34,1950
+35,Jawa Timur,East Java,Jawa-Bali,35,1950
+36,Banten,Banten,Jawa-Bali,36,2000
+51,Bali,Bali,Jawa-Bali,51,1958
+52,Nusa Tenggara Barat,West Nusa Tenggara,Nusa Tenggara,52,1958
+53,Nusa Tenggara Timur,East Nusa Tenggara,Nusa Tenggara,53,1958
+61,Kalimantan Barat,West Kalimantan,Kalimantan,61,1957
+62,Kalimantan Tengah,Central Kalimantan,Kalimantan,62,1957
+63,Kalimantan Selatan,South Kalimantan,Kalimantan,63,1956
+64,Kalimantan Timur,East Kalimantan,Kalimantan,64,1957
+65,Kalimantan Utara,North Kalimantan,Kalimantan,65,2012
+71,Sulawesi Utara,North Sulawesi,Sulawesi,71,1960
+72,Sulawesi Tengah,Central Sulawesi,Sulawesi,72,1964
+73,Sulawesi Selatan,South Sulawesi,Sulawesi,73,1960
+74,Sulawesi Tenggara,Southeast Sulawesi,Sulawesi,74,1964
+75,Gorontalo,Gorontalo,Sulawesi,75,2000
+76,Sulawesi Barat,West Sulawesi,Sulawesi,76,2004
+81,Maluku,Maluku,Maluku-Papua,81,1958
+82,Maluku Utara,North Maluku,Maluku-Papua,82,1999
+91,Papua,Papua,Maluku-Papua,91,1969
+92,Papua Barat,West Papua,Maluku-Papua,92,1999
+93,Papua Selatan,South Papua,Maluku-Papua,91,2022
+94,Papua Tengah,Central Papua,Maluku-Papua,91,2022
+95,Papua Pegunungan,Highland Papua,Maluku-Papua,91,2022
+96,Papua Barat Daya,Southwest Papua,Maluku-Papua,92,2022

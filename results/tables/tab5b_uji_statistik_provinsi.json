@@ -1,0 +1,88 @@
+{
+  "friedman": {
+    "statistic": 8.877450980392041,
+    "p_value": 0.2615747711943421,
+    "n_datasets": 68,
+    "n_models": 8,
+    "mean_ranks": {
+      "persistence": 4.0588235294117645,
+      "random_forest": 4.25,
+      "elasticnet": 4.279411764705882,
+      "svr": 4.397058823529412,
+      "mlp": 4.485294117647059,
+      "xgboost": 4.6911764705882355,
+      "ridge": 4.720588235294118,
+      "lightgbm": 5.117647058823529
+    }
+  },
+  "critical_difference": 1.2732746804066692,
+  "mean_ranks": {
+    "persistence": 4.0588235294117645,
+    "random_forest": 4.25,
+    "elasticnet": 4.279411764705882,
+    "svr": 4.397058823529412,
+    "mlp": 4.485294117647059,
+    "xgboost": 4.6911764705882355,
+    "ridge": 4.720588235294118,
+    "lightgbm": 5.117647058823529
+  },
+  "wilcoxon_vs_persistence": [
+    {
+      "model": "ridge",
+      "statistic": 770.0,
+      "p_value": 0.01379827701489794,
+      "median_diff": 0.4918815715918766,
+      "p_holm": 0.09658793910428558,
+      "significant_005": false
+    },
+    {
+      "model": "lightgbm",
+      "statistic": 792.0,
+      "p_value": 0.019909731248362424,
+      "median_diff": 0.12017037031714321,
+      "p_holm": 0.11945838749017454,
+      "significant_005": false
+    },
+    {
+      "model": "elasticnet",
+      "statistic": 799.0,
+      "p_value": 0.022296871586185013,
+      "median_diff": 0.3231788552010897,
+      "p_holm": 0.11945838749017454,
+      "significant_005": false
+    },
+    {
+      "model": "mlp",
+      "statistic": 813.0,
+      "p_value": 0.027826251690507106,
+      "median_diff": 0.07823349470817678,
+      "p_holm": 0.11945838749017454,
+      "significant_005": false
+    },
+    {
+      "model": "random_forest",
+      "statistic": 860.0,
+      "p_value": 0.05580688471868246,
+      "median_diff": 0.16607172718801713,
+      "p_holm": 0.1674206541560474,
+      "significant_005": false
+    },
+    {
+      "model": "xgboost",
+      "statistic": 884.0,
+      "p_value": 0.07741394284397775,
+      "median_diff": 0.13036616279277002,
+      "p_holm": 0.1674206541560474,
+      "significant_005": false
+    },
+    {
+      "model": "svr",
+      "statistic": 891.0,
+      "p_value": 0.08486688370955833,
+      "median_diff": 0.21766362908596285,
+      "p_holm": 0.1674206541560474,
+      "significant_005": false
+    }
+  ],
+  "n_blok": 68
+}

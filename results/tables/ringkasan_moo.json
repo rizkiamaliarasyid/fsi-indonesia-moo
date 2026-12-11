@@ -1,0 +1,21 @@
+{
+  "tahun": 2024,
+  "model_risiko": "mlp",
+  "spearman_pred_vs_aktual": 0.9899159663865545,
+  "n_skenario": 12,
+  "n_runs_per_algo": 15,
+  "pop_size": 120,
+  "n_gen": 300,
+  "perbaikan_f1_median": 4.5126550000000005,
+  "perbaikan_f1_min": 0.46608,
+  "perbaikan_f1_maks": 7.46171,
+  "perbaikan_f3_median": 6.297359999999999,
+  "skenario_moo_unggul": 12,
+  "wilcoxon_p": 0.00048828125,
+  "provinsi_bergeser_3plus": 20,
+  "hv_rata": {
+    "nsga2": 0.034149251709155795,
+    "nsga3": 0.03341792134473488,
+    "spea2": 0.03463621279500567
+  }
+}

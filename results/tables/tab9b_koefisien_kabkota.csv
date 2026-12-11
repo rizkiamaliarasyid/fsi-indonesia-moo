@@ -1,0 +1,14 @@
+fitur,label,koefisien,abs_koefisien
+ikp_delta1,Perubahan IKP t−1→t,-1.17996,1.17996
+ketersediaan_kosong,[penanda kosong] Indeks ketersediaan,0.824633,0.824633
+is_kota,Wilayah kota,0.257642,0.257642
+keterjangkauan,Indeks keterjangkauan,-0.242484,0.242484
+ikp,IKP tahun t,-0.17123,0.17123
+pemanfaatan,Indeks pemanfaatan,-0.169334,0.169334
+pemanfaatan_kosong,[penanda kosong] Indeks pemanfaatan,-0.168863,0.168863
+ikp_lag2_kosong,[penanda kosong] IKP t−2,-0.167863,0.167863
+keterjangkauan_kosong,[penanda kosong] Indeks keterjangkauan,-0.164235,0.164235
+ikp_lag2,IKP t−2,0.088562,0.088562
+ikp_lag1,IKP t−1,-0.0,0.0
+ketersediaan,Indeks ketersediaan,-0.0,0.0
+ikp_pct_tahun,Persentil IKP dalam tahun,-0.0,0.0

@@ -1,0 +1,17 @@
+fitur,label,shap_mean_abs,arah_asosiasi,perm_importance,perm_std,shap_share_persen
+stunting_balita,Stunting balita (%),0.453577,-0.769015,0.389547,0.041681,27.53
+ikp_delta1,Perubahan IKP t−1→t,0.223318,-0.642681,0.180725,0.024718,13.55
+puso_jagung,Rasio puso jagung (%),0.16115,-0.586362,0.10761,0.015574,9.78
+ikp,IKP tahun t,0.147077,-0.822644,0.091914,0.014009,8.93
+pangsa_pengeluaran_pangan_tinggi,Pangsa pengeluaran pangan >65%,0.12425,0.738885,0.085932,0.014717,7.54
+rt_tanpa_akses_air_bersih,RT tanpa air bersih (%),0.11202,0.34253,0.110668,0.014877,6.8
+ikp_lag2,IKP t−2,0.101532,0.22461,0.083568,0.012857,6.16
+puso_padi,Rasio puso padi (%),0.059835,-0.325075,0.057378,0.002704,3.63
+rls_perempuan_15plus,Lama sekolah perempuan 15+,0.059064,0.544028,0.053962,0.003383,3.58
+rasio_tenaga_kesehatan_kepadatan,Rasio tenaga kesehatan,0.055715,-0.748441,0.046679,0.00355,3.38
+rt_tanpa_akses_listrik,RT tanpa listrik (%),0.034289,0.401858,0.027763,0.002801,2.08
+ikp_lag1,IKP t−1,0.033747,-0.677467,0.023682,0.003353,2.05
+penduduk_miskin,Penduduk miskin (%),0.032698,0.246613,0.032213,0.002943,1.98
+angka_harapan_hidup,Angka harapan hidup,0.030877,0.481299,0.025785,0.00284,1.87
+ikp_pct_tahun,Persentil IKP dalam tahun,0.01464,0.003424,0.012561,0.00116,0.89
+ikp_lag2_kosong,[penanda kosong] IKP t−2,0.003917,-0.063593,0.002287,0.000424,0.24

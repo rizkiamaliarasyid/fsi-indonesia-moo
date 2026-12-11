@@ -1,0 +1,515 @@
+kode_kabkota,nama_kabkota,jenis,kode_prov,kode_prov_induk,nama_prov,nama_prov_induk,region
+1101,Kabupaten Aceh Selatan,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1102,Kabupaten Aceh Tenggara,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1103,Kabupaten Aceh Timur,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1104,Kabupaten Aceh Tengah,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1105,Kabupaten Aceh Barat,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1106,Kabupaten Aceh Besar,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1107,Kabupaten Pidie,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1108,Kabupaten Aceh Utara,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1109,Kabupaten Simeulue,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1110,Kabupaten Aceh Singkil,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1111,Kabupaten Bireuen,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1112,Kabupaten Aceh Barat Daya,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1113,Kabupaten Gayo Lues,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1114,Kabupaten Aceh Jaya,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1115,Kabupaten Nagan Raya,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1116,Kabupaten Aceh Tamiang,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1117,Kabupaten Bener Meriah,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1118,Kabupaten Pidie Jaya,Kabupaten,11,11,Aceh,Aceh,Sumatera
+1171,Kota Banda Aceh,Kota,11,11,Aceh,Aceh,Sumatera
+1172,Kota Sabang,Kota,11,11,Aceh,Aceh,Sumatera
+1173,Kota Lhokseumawe,Kota,11,11,Aceh,Aceh,Sumatera
+1174,Kota Langsa,Kota,11,11,Aceh,Aceh,Sumatera
+1175,Kota Subulussalam,Kota,11,11,Aceh,Aceh,Sumatera
+1201,Kabupaten Tapanuli Tengah,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1202,Kabupaten Tapanuli Utara,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1203,Kabupaten Tapanuli Selatan,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1204,Kabupaten Nias,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1205,Kabupaten Langkat,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1206,Kabupaten Karo,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1207,Kabupaten Deli Serdang,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1208,Kabupaten Simalungun,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1209,Kabupaten Asahan,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1210,Kabupaten Labuhanbatu,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1211,Kabupaten Dairi,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1212,Kabupaten Toba,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1213,Kabupaten Mandailing Natal,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1214,Kabupaten Nias Selatan,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1215,Kabupaten Pakpak Bharat,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1216,Kabupaten Humbang Hasundutan,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1217,Kabupaten Samosir,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1218,Kabupaten Serdang Bedagai,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1219,Kabupaten Batu Bara,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1220,Kabupaten Padang Lawas Utara,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1221,Kabupaten Padang Lawas,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1222,Kabupaten Labuhanbatu Selatan,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1223,Kabupaten Labuhanbatu Utara,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1224,Kabupaten Nias Utara,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1225,Kabupaten Nias Barat,Kabupaten,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1271,Kota Medan,Kota,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1272,Kota Pematangsiantar,Kota,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1273,Kota Sibolga,Kota,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1274,Kota Tanjung Balai,Kota,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1275,Kota Binjai,Kota,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1276,Kota Tebing Tinggi,Kota,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1277,Kota Padangsidimpuan,Kota,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1278,Kota Gunungsitoli,Kota,12,12,Sumatera Utara,Sumatera Utara,Sumatera
+1301,Kabupaten Pesisir Selatan,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1302,Kabupaten Solok,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1303,Kabupaten Sijunjung,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1304,Kabupaten Tanah Datar,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1305,Kabupaten Padang Pariaman,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1306,Kabupaten Agam,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1307,Kabupaten Lima Puluh Kota,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1308,Kabupaten Pasaman,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1309,Kabupaten Kepulauan Mentawai,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1310,Kabupaten Dharmasraya,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1311,Kabupaten Solok Selatan,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1312,Kabupaten Pasaman Barat,Kabupaten,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1371,Kota Padang,Kota,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1372,Kota Solok,Kota,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1373,Kota Sawahlunto,Kota,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1374,Kota Padang Panjang,Kota,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1375,Kota Bukittinggi,Kota,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1376,Kota Payakumbuh,Kota,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1377,Kota Pariaman,Kota,13,13,Sumatera Barat,Sumatera Barat,Sumatera
+1401,Kabupaten Kampar,Kabupaten,14,14,Riau,Riau,Sumatera
+1402,Kabupaten Indragiri Hulu,Kabupaten,14,14,Riau,Riau,Sumatera
+1403,Kabupaten Bengkalis,Kabupaten,14,14,Riau,Riau,Sumatera
+1404,Kabupaten Indragiri Hilir,Kabupaten,14,14,Riau,Riau,Sumatera
+1405,Kabupaten Pelalawan,Kabupaten,14,14,Riau,Riau,Sumatera
+1406,Kabupaten Rokan Hulu,Kabupaten,14,14,Riau,Riau,Sumatera
+1407,Kabupaten Rokan Hilir,Kabupaten,14,14,Riau,Riau,Sumatera
+1408,Kabupaten Siak,Kabupaten,14,14,Riau,Riau,Sumatera
+1409,Kabupaten Kuantan Singingi,Kabupaten,14,14,Riau,Riau,Sumatera
+1410,Kabupaten Kepulauan Meranti,Kabupaten,14,14,Riau,Riau,Sumatera
+1471,Kota Pekanbaru,Kota,14,14,Riau,Riau,Sumatera
+1472,Kota Dumai,Kota,14,14,Riau,Riau,Sumatera
+1501,Kabupaten Kerinci,Kabupaten,15,15,Jambi,Jambi,Sumatera
+1502,Kabupaten Merangin,Kabupaten,15,15,Jambi,Jambi,Sumatera
+1503,Kabupaten Sarolangun,Kabupaten,15,15,Jambi,Jambi,Sumatera
+1504,Kabupaten Batanghari,Kabupaten,15,15,Jambi,Jambi,Sumatera
+1505,Kabupaten Muaro Jambi,Kabupaten,15,15,Jambi,Jambi,Sumatera
+1506,Kabupaten Tanjung Jabung Barat,Kabupaten,15,15,Jambi,Jambi,Sumatera
+1507,Kabupaten Tanjung Jabung Timur,Kabupaten,15,15,Jambi,Jambi,Sumatera
+1508,Kabupaten Bungo,Kabupaten,15,15,Jambi,Jambi,Sumatera
+1509,Kabupaten Tebo,Kabupaten,15,15,Jambi,Jambi,Sumatera
+1571,Kota Jambi,Kota,15,15,Jambi,Jambi,Sumatera
+1572,Kota Sungai Penuh,Kota,15,15,Jambi,Jambi,Sumatera
+1601,Kabupaten Ogan Komering Ulu,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1602,Kabupaten Ogan Komering Ilir,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1603,Kabupaten Muara Enim,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1604,Kabupaten Lahat,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1605,Kabupaten Musi Rawas,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1606,Kabupaten Musi Banyuasin,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1607,Kabupaten Banyuasin,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1608,Kabupaten Ogan Komering Ulu Timur,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1609,Kabupaten Ogan Komering Ulu Selatan,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1610,Kabupaten Ogan Ilir,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1611,Kabupaten Empat Lawang,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1612,Kabupaten Penukal Abab Lematang Ilir,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1613,Kabupaten Musi Rawas Utara,Kabupaten,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1671,Kota Palembang,Kota,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1672,Kota Pagar Alam,Kota,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1673,Kota Lubuk Linggau,Kota,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1674,Kota Prabumulih,Kota,16,16,Sumatera Selatan,Sumatera Selatan,Sumatera
+1701,Kabupaten Bengkulu Selatan,Kabupaten,17,17,Bengkulu,Bengkulu,Sumatera
+1702,Kabupaten Rejang Lebong,Kabupaten,17,17,Bengkulu,Bengkulu,Sumatera
+1703,Kabupaten Bengkulu Utara,Kabupaten,17,17,Bengkulu,Bengkulu,Sumatera
+1704,Kabupaten Kaur,Kabupaten,17,17,Bengkulu,Bengkulu,Sumatera
+1705,Kabupaten Seluma,Kabupaten,17,17,Bengkulu,Bengkulu,Sumatera
+1706,Kabupaten Muko Muko,Kabupaten,17,17,Bengkulu,Bengkulu,Sumatera
+1707,Kabupaten Lebong,Kabupaten,17,17,Bengkulu,Bengkulu,Sumatera
+1708,Kabupaten Kepahiang,Kabupaten,17,17,Bengkulu,Bengkulu,Sumatera
+1709,Kabupaten Bengkulu Tengah,Kabupaten,17,17,Bengkulu,Bengkulu,Sumatera
+1771,Kota Bengkulu,Kota,17,17,Bengkulu,Bengkulu,Sumatera
+1801,Kabupaten Lampung Selatan,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1802,Kabupaten Lampung Tengah,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1803,Kabupaten Lampung Utara,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1804,Kabupaten Lampung Barat,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1805,Kabupaten Tulang Bawang,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1806,Kabupaten Tanggamus,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1807,Kabupaten Lampung Timur,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1808,Kabupaten Way Kanan,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1809,Kabupaten Pesawaran,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1810,Kabupaten Pringsewu,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1811,Kabupaten Mesuji,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1812,Kabupaten Tulang Bawang Barat,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1813,Kabupaten Pesisir Barat,Kabupaten,18,18,Lampung,Lampung,Sumatera
+1871,Kota Bandar Lampung,Kota,18,18,Lampung,Lampung,Sumatera
+1872,Kota Metro,Kota,18,18,Lampung,Lampung,Sumatera
+1901,Kabupaten Bangka,Kabupaten,19,19,Kepulauan Bangka Belitung,Kepulauan Bangka Belitung,Sumatera
+1902,Kabupaten Belitung,Kabupaten,19,19,Kepulauan Bangka Belitung,Kepulauan Bangka Belitung,Sumatera
+1903,Kabupaten Bangka Selatan,Kabupaten,19,19,Kepulauan Bangka Belitung,Kepulauan Bangka Belitung,Sumatera
+1904,Kabupaten Bangka Tengah,Kabupaten,19,19,Kepulauan Bangka Belitung,Kepulauan Bangka Belitung,Sumatera
+1905,Kabupaten Bangka Barat,Kabupaten,19,19,Kepulauan Bangka Belitung,Kepulauan Bangka Belitung,Sumatera
+1906,Kabupaten Belitung Timur,Kabupaten,19,19,Kepulauan Bangka Belitung,Kepulauan Bangka Belitung,Sumatera
+1971,Kota Pangkal Pinang,Kota,19,19,Kepulauan Bangka Belitung,Kepulauan Bangka Belitung,Sumatera
+2101,Kabupaten Bintan,Kabupaten,21,21,Kepulauan Riau,Kepulauan Riau,Sumatera
+2102,Kabupaten Karimun,Kabupaten,21,21,Kepulauan Riau,Kepulauan Riau,Sumatera
+2103,Kabupaten Natuna,Kabupaten,21,21,Kepulauan Riau,Kepulauan Riau,Sumatera
+2104,Kabupaten Lingga,Kabupaten,21,21,Kepulauan Riau,Kepulauan Riau,Sumatera
+2105,Kabupaten Kepulauan Anambas,Kabupaten,21,21,Kepulauan Riau,Kepulauan Riau,Sumatera
+2171,Kota Batam,Kota,21,21,Kepulauan Riau,Kepulauan Riau,Sumatera
+2172,Kota Tanjung Pinang,Kota,21,21,Kepulauan Riau,Kepulauan Riau,Sumatera
+3101,Kabupaten Kepulauan Seribu,Kabupaten,31,31,DKI Jakarta,DKI Jakarta,Jawa-Bali
+3171,Kota Jakarta Pusat,Kota,31,31,DKI Jakarta,DKI Jakarta,Jawa-Bali
+3172,Kota Jakarta Utara,Kota,31,31,DKI Jakarta,DKI Jakarta,Jawa-Bali
+3173,Kota Jakarta Barat,Kota,31,31,DKI Jakarta,DKI Jakarta,Jawa-Bali
+3174,Kota Jakarta Selatan,Kota,31,31,DKI Jakarta,DKI Jakarta,Jawa-Bali
+3175,Kota Jakarta Timur,Kota,31,31,DKI Jakarta,DKI Jakarta,Jawa-Bali
+3201,Kabupaten Bogor,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3202,Kabupaten Sukabumi,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3203,Kabupaten Cianjur,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3204,Kabupaten Bandung,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3205,Kabupaten Garut,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3206,Kabupaten Tasikmalaya,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3207,Kabupaten Ciamis,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3208,Kabupaten Kuningan,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3209,Kabupaten Cirebon,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3210,Kabupaten Majalengka,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3211,Kabupaten Sumedang,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3212,Kabupaten Indramayu,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3213,Kabupaten Subang,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3214,Kabupaten Purwakarta,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3215,Kabupaten Karawang,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3216,Kabupaten Bekasi,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3217,Kabupaten Bandung Barat,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3218,Kabupaten Pangandaran,Kabupaten,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3271,Kota Bogor,Kota,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3272,Kota Sukabumi,Kota,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3273,Kota Bandung,Kota,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3274,Kota Cirebon,Kota,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3275,Kota Bekasi,Kota,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3276,Kota Depok,Kota,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3277,Kota Cimahi,Kota,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3278,Kota Tasikmalaya,Kota,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3279,Kota Banjar,Kota,32,32,Jawa Barat,Jawa Barat,Jawa-Bali
+3301,Kabupaten Cilacap,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3302,Kabupaten Banyumas,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3303,Kabupaten Purbalingga,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3304,Kabupaten Banjarnegara,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3305,Kabupaten Kebumen,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3306,Kabupaten Purworejo,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3307,Kabupaten Wonosobo,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3308,Kabupaten Magelang,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3309,Kabupaten Boyolali,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3310,Kabupaten Klaten,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3311,Kabupaten Sukoharjo,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3312,Kabupaten Wonogiri,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3313,Kabupaten Karanganyar,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3314,Kabupaten Sragen,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3315,Kabupaten Grobogan,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3316,Kabupaten Blora,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3317,Kabupaten Rembang,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3318,Kabupaten Pati,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3319,Kabupaten Kudus,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3320,Kabupaten Jepara,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3321,Kabupaten Demak,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3322,Kabupaten Semarang,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3323,Kabupaten Temanggung,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3324,Kabupaten Kendal,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3325,Kabupaten Batang,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3326,Kabupaten Pekalongan,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3327,Kabupaten Pemalang,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3328,Kabupaten Tegal,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3329,Kabupaten Brebes,Kabupaten,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3371,Kota Magelang,Kota,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3372,Kota Surakarta,Kota,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3373,Kota Salatiga,Kota,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3374,Kota Semarang,Kota,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3375,Kota Pekalongan,Kota,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3376,Kota Tegal,Kota,33,33,Jawa Tengah,Jawa Tengah,Jawa-Bali
+3401,Kabupaten Kulon Progo,Kabupaten,34,34,DI Yogyakarta,DI Yogyakarta,Jawa-Bali
+3402,Kabupaten Bantul,Kabupaten,34,34,DI Yogyakarta,DI Yogyakarta,Jawa-Bali
+3403,Kabupaten Gunungkidul,Kabupaten,34,34,DI Yogyakarta,DI Yogyakarta,Jawa-Bali
+3404,Kabupaten Sleman,Kabupaten,34,34,DI Yogyakarta,DI Yogyakarta,Jawa-Bali
+3471,Kota Yogyakarta,Kota,34,34,DI Yogyakarta,DI Yogyakarta,Jawa-Bali
+3501,Kabupaten Pacitan,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3502,Kabupaten Ponorogo,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3503,Kabupaten Trenggalek,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3504,Kabupaten Tulungagung,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3505,Kabupaten Blitar,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3506,Kabupaten Kediri,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3507,Kabupaten Malang,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3508,Kabupaten Lumajang,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3509,Kabupaten Jember,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3510,Kabupaten Banyuwangi,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3511,Kabupaten Bondowoso,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3512,Kabupaten Situbondo,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3513,Kabupaten Probolinggo,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3514,Kabupaten Pasuruan,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3515,Kabupaten Sidoarjo,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3516,Kabupaten Mojokerto,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3517,Kabupaten Jombang,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3518,Kabupaten Nganjuk,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3519,Kabupaten Madiun,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3520,Kabupaten Magetan,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3521,Kabupaten Ngawi,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3522,Kabupaten Bojonegoro,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3523,Kabupaten Tuban,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3524,Kabupaten Lamongan,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3525,Kabupaten Gresik,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3526,Kabupaten Bangkalan,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3527,Kabupaten Sampang,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3528,Kabupaten Pamekasan,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3529,Kabupaten Sumenep,Kabupaten,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3571,Kota Kediri,Kota,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3572,Kota Blitar,Kota,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3573,Kota Malang,Kota,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3574,Kota Probolinggo,Kota,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3575,Kota Pasuruan,Kota,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3576,Kota Mojokerto,Kota,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3577,Kota Madiun,Kota,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3578,Kota Surabaya,Kota,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3579,Kota Batu,Kota,35,35,Jawa Timur,Jawa Timur,Jawa-Bali
+3601,Kabupaten Pandeglang,Kabupaten,36,36,Banten,Banten,Jawa-Bali
+3602,Kabupaten Lebak,Kabupaten,36,36,Banten,Banten,Jawa-Bali
+3603,Kabupaten Tangerang,Kabupaten,36,36,Banten,Banten,Jawa-Bali
+3604,Kabupaten Serang,Kabupaten,36,36,Banten,Banten,Jawa-Bali
+3671,Kota Tangerang,Kota,36,36,Banten,Banten,Jawa-Bali
+3672,Kota Cilegon,Kota,36,36,Banten,Banten,Jawa-Bali
+3673,Kota Serang,Kota,36,36,Banten,Banten,Jawa-Bali
+3674,Kota Tangerang Selatan,Kota,36,36,Banten,Banten,Jawa-Bali
+5101,Kabupaten Jembrana,Kabupaten,51,51,Bali,Bali,Jawa-Bali
+5102,Kabupaten Tabanan,Kabupaten,51,51,Bali,Bali,Jawa-Bali
+5103,Kabupaten Badung,Kabupaten,51,51,Bali,Bali,Jawa-Bali
+5104,Kabupaten Gianyar,Kabupaten,51,51,Bali,Bali,Jawa-Bali
+5105,Kabupaten Klungkung,Kabupaten,51,51,Bali,Bali,Jawa-Bali
+5106,Kabupaten Bangli,Kabupaten,51,51,Bali,Bali,Jawa-Bali
+5107,Kabupaten Karangasem,Kabupaten,51,51,Bali,Bali,Jawa-Bali
+5108,Kabupaten Buleleng,Kabupaten,51,51,Bali,Bali,Jawa-Bali
+5171,Kota Denpasar,Kota,51,51,Bali,Bali,Jawa-Bali
+5201,Kabupaten Lombok Barat,Kabupaten,52,52,Nusa Tenggara Barat,Nusa Tenggara Barat,Nusa Tenggara
+5202,Kabupaten Lombok Tengah,Kabupaten,52,52,Nusa Tenggara Barat,Nusa Tenggara Barat,Nusa Tenggara
+5203,Kabupaten Lombok Timur,Kabupaten,52,52,Nusa Tenggara Barat,Nusa Tenggara Barat,Nusa Tenggara
+5204,Kabupaten Sumbawa,Kabupaten,52,52,Nusa Tenggara Barat,Nusa Tenggara Barat,Nusa Tenggara
+5205,Kabupaten Dompu,Kabupaten,52,52,Nusa Tenggara Barat,Nusa Tenggara Barat,Nusa Tenggara
+5206,Kabupaten Bima,Kabupaten,52,52,Nusa Tenggara Barat,Nusa Tenggara Barat,Nusa Tenggara
+5207,Kabupaten Sumbawa Barat,Kabupaten,52,52,Nusa Tenggara Barat,Nusa Tenggara Barat,Nusa Tenggara
+5208,Kabupaten Lombok Utara,Kabupaten,52,52,Nusa Tenggara Barat,Nusa Tenggara Barat,Nusa Tenggara
+5271,Kota Mataram,Kota,52,52,Nusa Tenggara Barat,Nusa Tenggara Barat,Nusa Tenggara
+5272,Kota Bima,Kota,52,52,Nusa Tenggara Barat,Nusa Tenggara Barat,Nusa Tenggara
+5301,Kabupaten Kupang,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5302,Kabupaten Timor Tengah Selatan,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5303,Kabupaten Timor Tengah Utara,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5304,Kabupaten Belu,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5305,Kabupaten Alor,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5306,Kabupaten Flores Timur,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5307,Kabupaten Sikka,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5308,Kabupaten Ende,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5309,Kabupaten Ngada,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5310,Kabupaten Manggarai,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5311,Kabupaten Sumba Timur,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5312,Kabupaten Sumba Barat,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5313,Kabupaten Lembata,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5314,Kabupaten Rote Ndao,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5315,Kabupaten Manggarai Barat,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5316,Kabupaten Nagekeo,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5317,Kabupaten Sumba Tengah,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5318,Kabupaten Sumba Barat Daya,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5319,Kabupaten Manggarai Timur,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5320,Kabupaten Sabu Raijua,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5321,Kabupaten Malaka,Kabupaten,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+5371,Kota Kupang,Kota,53,53,Nusa Tenggara Timur,Nusa Tenggara Timur,Nusa Tenggara
+6101,Kabupaten Sambas,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6102,Kabupaten Mempawah,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6103,Kabupaten Sanggau,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6104,Kabupaten Ketapang,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6105,Kabupaten Sintang,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6106,Kabupaten Kapuas Hulu,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6107,Kabupaten Bengkayang,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6108,Kabupaten Landak,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6109,Kabupaten Sekadau,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6110,Kabupaten Melawi,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6111,Kabupaten Kayong Utara,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6112,Kabupaten Kubu Raya,Kabupaten,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6171,Kota Pontianak,Kota,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6172,Kota Singkawang,Kota,61,61,Kalimantan Barat,Kalimantan Barat,Kalimantan
+6201,Kabupaten Kotawaringin Barat,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6202,Kabupaten Kotawaringin Timur,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6203,Kabupaten Kapuas,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6204,Kabupaten Barito Selatan,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6205,Kabupaten Barito Utara,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6206,Kabupaten Katingan,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6207,Kabupaten Seruyan,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6208,Kabupaten Sukamara,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6209,Kabupaten Lamandau,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6210,Kabupaten Gunung Mas,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6211,Kabupaten Pulang Pisau,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6212,Kabupaten Murung Raya,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6213,Kabupaten Barito Timur,Kabupaten,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6271,Kota Palangkaraya,Kota,62,62,Kalimantan Tengah,Kalimantan Tengah,Kalimantan
+6301,Kabupaten Tanah Laut,Kabupaten,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6302,Kabupaten Kotabaru,Kabupaten,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6303,Kabupaten Banjar,Kabupaten,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6304,Kabupaten Barito Kuala,Kabupaten,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6305,Kabupaten Tapin,Kabupaten,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6306,Kabupaten Hulu Sungai Selatan,Kabupaten,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6307,Kabupaten Hulu Sungai Tengah,Kabupaten,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6308,Kabupaten Hulu Sungai Utara,Kabupaten,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6309,Kabupaten Tabalong,Kabupaten,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6310,Kabupaten Tanah Bumbu,Kabupaten,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6311,Kabupaten Balangan,Kabupaten,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6371,Kota Banjarmasin,Kota,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6372,Kota Banjarbaru,Kota,63,63,Kalimantan Selatan,Kalimantan Selatan,Kalimantan
+6401,Kabupaten Paser,Kabupaten,64,64,Kalimantan Timur,Kalimantan Timur,Kalimantan
+6402,Kabupaten Kutai Kartanegara,Kabupaten,64,64,Kalimantan Timur,Kalimantan Timur,Kalimantan
+6403,Kabupaten Berau,Kabupaten,64,64,Kalimantan Timur,Kalimantan Timur,Kalimantan
+6407,Kabupaten Kutai Barat,Kabupaten,64,64,Kalimantan Timur,Kalimantan Timur,Kalimantan
+6408,Kabupaten Kutai Timur,Kabupaten,64,64,Kalimantan Timur,Kalimantan Timur,Kalimantan
+6409,Kabupaten Penajam Paser Utara,Kabupaten,64,64,Kalimantan Timur,Kalimantan Timur,Kalimantan
+6411,Kabupaten Mahakam Ulu,Kabupaten,64,64,Kalimantan Timur,Kalimantan Timur,Kalimantan
+6471,Kota Balikpapan,Kota,64,64,Kalimantan Timur,Kalimantan Timur,Kalimantan
+6472,Kota Samarinda,Kota,64,64,Kalimantan Timur,Kalimantan Timur,Kalimantan
+6474,Kota Bontang,Kota,64,64,Kalimantan Timur,Kalimantan Timur,Kalimantan
+6501,Kabupaten Bulungan,Kabupaten,65,65,Kalimantan Utara,Kalimantan Utara,Kalimantan
+6502,Kabupaten Malinau,Kabupaten,65,65,Kalimantan Utara,Kalimantan Utara,Kalimantan
+6503,Kabupaten Nunukan,Kabupaten,65,65,Kalimantan Utara,Kalimantan Utara,Kalimantan
+6504,Kabupaten Tana Tidung,Kabupaten,65,65,Kalimantan Utara,Kalimantan Utara,Kalimantan
+6571,Kota Tarakan,Kota,65,65,Kalimantan Utara,Kalimantan Utara,Kalimantan
+7101,Kabupaten Bolaang Mongondow,Kabupaten,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7102,Kabupaten Minahasa,Kabupaten,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7103,Kabupaten Kepulauan Sangihe,Kabupaten,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7104,Kabupaten Kepulauan Talaud,Kabupaten,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7105,Kabupaten Minahasa Selatan,Kabupaten,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7106,Kabupaten Minahasa Utara,Kabupaten,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7107,Kabupaten Minahasa Tenggara,Kabupaten,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7108,Kabupaten Bolaang Mongondow Utara,Kabupaten,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7109,Kabupaten Kepulauan Siau Tagulandang Biaro (Sitaro),Kabupaten,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7110,Kabupaten Bolaang Mongondow Timur,Kabupaten,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7111,Kabupaten Bolaang Mongondow Selatan,Kabupaten,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7171,Kota Manado,Kota,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7172,Kota Bitung,Kota,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7173,Kota Tomohon,Kota,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7174,Kota Kotamobagu,Kota,71,71,Sulawesi Utara,Sulawesi Utara,Sulawesi
+7201,Kabupaten Banggai,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7202,Kabupaten Poso,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7203,Kabupaten Donggala,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7204,Kabupaten Toli Toli,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7205,Kabupaten Buol,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7206,Kabupaten Morowali,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7207,Kabupaten Banggai Kepulauan,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7208,Kabupaten Parigi Moutong,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7209,Kabupaten Tojo Una Una,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7210,Kabupaten Sigi,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7211,Kabupaten Banggai Laut,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7212,Kabupaten Morowali Utara,Kabupaten,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7271,Kota Palu,Kota,72,72,Sulawesi Tengah,Sulawesi Tengah,Sulawesi
+7301,Kabupaten Kepulauan Selayar,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7302,Kabupaten Bulukumba,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7303,Kabupaten Bantaeng,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7304,Kabupaten Jeneponto,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7305,Kabupaten Takalar,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7306,Kabupaten Gowa,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7307,Kabupaten Sinjai,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7308,Kabupaten Bone,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7309,Kabupaten Maros,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7310,Kabupaten Pangkajene Kepulauan,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7311,Kabupaten Barru,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7312,Kabupaten Soppeng,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7313,Kabupaten Wajo,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7314,Kabupaten Sidenreng Rappang,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7315,Kabupaten Pinrang,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7316,Kabupaten Enrekang,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7317,Kabupaten Luwu,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7318,Kabupaten Tana Toraja,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7322,Kabupaten Luwu Utara,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7324,Kabupaten Luwu Timur,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7326,Kabupaten Toraja Utara,Kabupaten,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7371,Kota Makassar,Kota,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7372,Kota Pare Pare,Kota,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7373,Kota Palopo,Kota,73,73,Sulawesi Selatan,Sulawesi Selatan,Sulawesi
+7401,Kabupaten Kolaka,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7402,Kabupaten Konawe,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7403,Kabupaten Muna,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7404,Kabupaten Buton,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7405,Kabupaten Konawe Selatan,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7406,Kabupaten Bombana,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7407,Kabupaten Wakatobi,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7408,Kabupaten Kolaka Utara,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7409,Kabupaten Konawe Utara,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7410,Kabupaten Buton Utara,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7411,Kabupaten Kolaka Timur,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7412,Kabupaten Konawe Kepulauan,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7413,Kabupaten Muna Barat,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7414,Kabupaten Buton Tengah,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7415,Kabupaten Buton Selatan,Kabupaten,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7471,Kota Kendari,Kota,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7472,Kota Bau Bau,Kota,74,74,Sulawesi Tenggara,Sulawesi Tenggara,Sulawesi
+7501,Kabupaten Gorontalo,Kabupaten,75,75,Gorontalo,Gorontalo,Sulawesi
+7502,Kabupaten Boalemo,Kabupaten,75,75,Gorontalo,Gorontalo,Sulawesi
+7503,Kabupaten Bone Bolango,Kabupaten,75,75,Gorontalo,Gorontalo,Sulawesi
+7504,Kabupaten Pahuwato,Kabupaten,75,75,Gorontalo,Gorontalo,Sulawesi
+7505,Kabupaten Gorontalo Utara,Kabupaten,75,75,Gorontalo,Gorontalo,Sulawesi
+7571,Kota Gorontalo,Kota,75,75,Gorontalo,Gorontalo,Sulawesi
+7601,Kabupaten Pasangkayu (Mamuju Utara),Kabupaten,76,76,Sulawesi Barat,Sulawesi Barat,Sulawesi
+7602,Kabupaten Mamuju,Kabupaten,76,76,Sulawesi Barat,Sulawesi Barat,Sulawesi
+7603,Kabupaten Mamasa,Kabupaten,76,76,Sulawesi Barat,Sulawesi Barat,Sulawesi
+7604,Kabupaten Polewali Mandar,Kabupaten,76,76,Sulawesi Barat,Sulawesi Barat,Sulawesi
+7605,Kabupaten Majene,Kabupaten,76,76,Sulawesi Barat,Sulawesi Barat,Sulawesi
+7606,Kabupaten Mamuju Tengah,Kabupaten,76,76,Sulawesi Barat,Sulawesi Barat,Sulawesi
+8101,Kabupaten Maluku Tengah,Kabupaten,81,81,Maluku,Maluku,Maluku-Papua
+8102,Kabupaten Maluku Tenggara,Kabupaten,81,81,Maluku,Maluku,Maluku-Papua
+8103,Kabupaten Kepulauan Tanimbar (Maluku Tenggara Barat),Kabupaten,81,81,Maluku,Maluku,Maluku-Papua
+8104,Kabupaten Buru,Kabupaten,81,81,Maluku,Maluku,Maluku-Papua
+8105,Kabupaten Seram Bagian Timur,Kabupaten,81,81,Maluku,Maluku,Maluku-Papua
+8106,Kabupaten Seram Bagian Barat,Kabupaten,81,81,Maluku,Maluku,Maluku-Papua
+8107,Kabupaten Kepulauan Aru,Kabupaten,81,81,Maluku,Maluku,Maluku-Papua
+8108,Kabupaten Maluku Barat Daya,Kabupaten,81,81,Maluku,Maluku,Maluku-Papua
+8109,Kabupaten Buru Selatan,Kabupaten,81,81,Maluku,Maluku,Maluku-Papua
+8171,Kota Ambon,Kota,81,81,Maluku,Maluku,Maluku-Papua
+8172,Kota Tual,Kota,81,81,Maluku,Maluku,Maluku-Papua
+8201,Kabupaten Halmahera Barat,Kabupaten,82,82,Maluku Utara,Maluku Utara,Maluku-Papua
+8202,Kabupaten Halmahera Tengah,Kabupaten,82,82,Maluku Utara,Maluku Utara,Maluku-Papua
+8203,Kabupaten Halmahera Utara,Kabupaten,82,82,Maluku Utara,Maluku Utara,Maluku-Papua
+8204,Kabupaten Halmahera Selatan,Kabupaten,82,82,Maluku Utara,Maluku Utara,Maluku-Papua
+8205,Kabupaten Kepulauan Sula,Kabupaten,82,82,Maluku Utara,Maluku Utara,Maluku-Papua
+8206,Kabupaten Halmahera Timur,Kabupaten,82,82,Maluku Utara,Maluku Utara,Maluku-Papua
+8207,Kabupaten Pulau Morotai,Kabupaten,82,82,Maluku Utara,Maluku Utara,Maluku-Papua
+8208,Kabupaten Pulau Taliabu,Kabupaten,82,82,Maluku Utara,Maluku Utara,Maluku-Papua
+8271,Kota Ternate,Kota,82,82,Maluku Utara,Maluku Utara,Maluku-Papua
+8272,Kota Tidore Kepulauan,Kota,82,82,Maluku Utara,Maluku Utara,Maluku-Papua
+9103,Kabupaten Jayapura,Kabupaten,91,91,Papua,Papua,Maluku-Papua
+9105,Kabupaten Kepulauan Yapen,Kabupaten,91,91,Papua,Papua,Maluku-Papua
+9106,Kabupaten Biak Numfor,Kabupaten,91,91,Papua,Papua,Maluku-Papua
+9110,Kabupaten Sarmi,Kabupaten,91,91,Papua,Papua,Maluku-Papua
+9111,Kabupaten Keerom,Kabupaten,91,91,Papua,Papua,Maluku-Papua
+9115,Kabupaten Waropen,Kabupaten,91,91,Papua,Papua,Maluku-Papua
+9119,Kabupaten Supiori,Kabupaten,91,91,Papua,Papua,Maluku-Papua
+9120,Kabupaten Mamberamo Raya,Kabupaten,91,91,Papua,Papua,Maluku-Papua
+9171,Kota Jayapura,Kota,91,91,Papua,Papua,Maluku-Papua
+9201,Kabupaten Sorong,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9202,Kabupaten Manokwari,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9203,Kabupaten Fak Fak,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9204,Kabupaten Sorong Selatan,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9205,Kabupaten Raja Ampat,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9206,Kabupaten Teluk Bintuni,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9207,Kabupaten Teluk Wondama,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9208,Kabupaten Kaimana,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9209,Kabupaten Tambrauw,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9210,Kabupaten Maybrat,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9211,Kabupaten Manokwari Selatan,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9212,Kabupaten Pegunungan Arfak,Kabupaten,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9271,Kota Sorong,Kota,92,92,Papua Barat,Papua Barat,Maluku-Papua
+9301,Kabupaten Merauke,Kabupaten,93,91,Papua Selatan,Papua,Maluku-Papua
+9302,Kabupaten Boven Digoel,Kabupaten,93,91,Papua Selatan,Papua,Maluku-Papua
+9303,Kabupaten Mappi,Kabupaten,93,91,Papua Selatan,Papua,Maluku-Papua
+9304,Kabupaten Asmat,Kabupaten,93,91,Papua Selatan,Papua,Maluku-Papua
+9401,Kabupaten Nabire,Kabupaten,94,91,Papua Tengah,Papua,Maluku-Papua
+9402,Kabupaten Puncak Jaya,Kabupaten,94,91,Papua Tengah,Papua,Maluku-Papua
+9403,Kabupaten Paniai,Kabupaten,94,91,Papua Tengah,Papua,Maluku-Papua
+9404,Kabupaten Mimika,Kabupaten,94,91,Papua Tengah,Papua,Maluku-Papua
+9405,Kabupaten Puncak,Kabupaten,94,91,Papua Tengah,Papua,Maluku-Papua
+9406,Kabupaten Dogiyai,Kabupaten,94,91,Papua Tengah,Papua,Maluku-Papua
+9407,Kabupaten Intan Jaya,Kabupaten,94,91,Papua Tengah,Papua,Maluku-Papua
+9408,Kabupaten Deiyai,Kabupaten,94,91,Papua Tengah,Papua,Maluku-Papua
+9501,Kabupaten Jayawijaya,Kabupaten,95,91,Papua Pegunungan,Papua,Maluku-Papua
+9502,Kabupaten Pegunungan Bintang,Kabupaten,95,91,Papua Pegunungan,Papua,Maluku-Papua
+9503,Kabupaten Yahukimo,Kabupaten,95,91,Papua Pegunungan,Papua,Maluku-Papua
+9504,Kabupaten Tolikara,Kabupaten,95,91,Papua Pegunungan,Papua,Maluku-Papua
+9505,Kabupaten Mamberamo Tengah,Kabupaten,95,91,Papua Pegunungan,Papua,Maluku-Papua
+9506,Kabupaten Yalimo,Kabupaten,95,91,Papua Pegunungan,Papua,Maluku-Papua
+9507,Kabupaten Lanny Jaya,Kabupaten,95,91,Papua Pegunungan,Papua,Maluku-Papua
+9508,Kabupaten Nduga,Kabupaten,95,91,Papua Pegunungan,Papua,Maluku-Papua

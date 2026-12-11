@@ -1,0 +1,88 @@
+{
+  "friedman": {
+    "statistic": 150.20903588413057,
+    "p_value": 3.66955468064138e-29,
+    "n_datasets": 1542,
+    "n_models": 8,
+    "mean_ranks": {
+      "mlp": 4.19455252918288,
+      "elasticnet": 4.247730220492866,
+      "ridge": 4.298313878080415,
+      "persistence": 4.379377431906615,
+      "random_forest": 4.430609597924773,
+      "svr": 4.610246433203631,
+      "xgboost": 4.879377431906615,
+      "lightgbm": 4.959792477302205
+    }
+  },
+  "critical_difference": 0.26738335760136417,
+  "mean_ranks": {
+    "mlp": 4.19455252918288,
+    "elasticnet": 4.247730220492866,
+    "ridge": 4.298313878080415,
+    "persistence": 4.379377431906615,
+    "random_forest": 4.430609597924773,
+    "svr": 4.610246433203631,
+    "xgboost": 4.879377431906615,
+    "lightgbm": 4.959792477302205
+  },
+  "wilcoxon_vs_persistence": [
+    {
+      "model": "lightgbm",
+      "statistic": 457419.0,
+      "p_value": 3.930697210094669e-15,
+      "median_diff": 0.29645241009265466,
+      "p_holm": 2.7514880470662682e-14,
+      "significant_005": true
+    },
+    {
+      "model": "xgboost",
+      "statistic": 476459.0,
+      "p_value": 1.3022352494294512e-11,
+      "median_diff": 0.20065677831937337,
+      "p_holm": 7.813411496576708e-11,
+      "significant_005": true
+    },
+    {
+      "model": "random_forest",
+      "statistic": 553701.0,
+      "p_value": 0.018692693904298285,
+      "median_diff": 0.03337535424139853,
+      "p_holm": 0.09346346952149143,
+      "significant_005": false
+    },
+    {
+      "model": "elasticnet",
+      "statistic": 565991.0,
+      "p_value": 0.0991789719294768,
+      "median_diff": -0.03969185543997837,
+      "p_holm": 0.3967158877179072,
+      "significant_005": false
+    },
+    {
+      "model": "svr",
+      "statistic": 566192.0,
+      "p_value": 0.10155659802999029,
+      "median_diff": -0.006867591229195341,
+      "p_holm": 0.3967158877179072,
+      "significant_005": false
+    },
+    {
+      "model": "mlp",
+      "statistic": 581186.0,
+      "p_value": 0.43540295413651886,
+      "median_diff": -0.028073995870575217,
+      "p_holm": 0.8708059082730377,
+      "significant_005": false
+    },
+    {
+      "model": "ridge",
+      "statistic": 591926.0,
+      "p_value": 0.8682719068673579,
+      "median_diff": -0.002732531944003788,
+      "p_holm": 0.8708059082730377,
+      "significant_005": false
+    }
+  ],
+  "n_blok": 1542
+}

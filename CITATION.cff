@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Code and data for: Predicting and Prioritising Food-Vulnerable Provinces Using Machine Learning and Multi-Objective Optimisation"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - given-names: Rizki Amalia
+    family-names: Rasyid
+  - given-names: Muhammad
+    family-names: Faisal
+    affiliation: "Department of Informatics, Universitas Muhammadiyah Makassar, Indonesia"
+  - given-names: Desi
+    family-names: Anggreani
+  - given-names: Zhipeng
+    family-names: Feng
+    affiliation: "School of Culture Creativity and Media, Hangzhou Normal University, China"
+  - given-names: Titin
+    family-names: Wahyuni
+keywords:
+  - food security
+  - machine learning
+  - multi-objective optimisation
+  - NSGA-II
+  - Indonesia
+preferred-citation:
+  type: article
+  title: "Predicting and Prioritising Food-Vulnerable Provinces Using Machine Learning and Multi-Objective Optimisation"
+  authors:
+    - given-names: Rizki Amalia
+      family-names: Rasyid
+    - given-names: Muhammad
+      family-names: Faisal
+    - given-names: Desi
+      family-names: Anggreani
+    - given-names: Zhipeng
+      family-names: Feng
+    - given-names: Titin
+      family-names: Wahyuni
+  year: 2026
+  notes: "Manuscript under review (ID K-2754)."

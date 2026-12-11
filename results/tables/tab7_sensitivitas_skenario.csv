@@ -1,0 +1,13 @@
+skenario,efficacy,biaya_heterogen,need_proporsional,algo_terbaik,f1_baseline,f1_moo,perbaikan_f1_persen,f3_baseline,f3_moo,perbaikan_f3_persen,total_belanja
+eff0.4_biaya-rata_need-rata,0.4,False,False,nsga2,0.43759,0.42447,2.99738,0.32527,0.30122,7.39349,0.18157
+eff0.4_biaya-rata_need-prop,0.4,False,True,nsga2,0.44986,0.44512,1.05413,0.33582,0.31664,5.71026,0.16471
+eff0.4_biaya-het_need-rata,0.4,True,False,nsga2,0.4361,0.42199,3.23526,0.32465,0.29803,8.19933,0.18724
+eff0.4_biaya-het_need-prop,0.4,True,True,nsga2,0.45828,0.45614,0.46608,0.33766,0.33038,2.15736,0.12557
+eff0.6_biaya-rata_need-rata,0.6,False,False,nsga2,0.36594,0.33863,7.46171,0.28968,0.26974,6.88446,0.30285
+eff0.6_biaya-rata_need-prop,0.6,False,True,spea2,0.31512,0.29955,4.94003,0.29298,0.2157,26.37751,0.52733
+eff0.6_biaya-het_need-rata,0.6,True,False,nsga2,0.36874,0.34235,7.15692,0.29134,0.27056,7.13339,0.29572
+eff0.6_biaya-het_need-prop,0.6,True,True,spea2,0.28411,0.2725,4.08528,0.27736,0.2058,25.79945,0.62343
+eff0.8_biaya-rata_need-rata,0.8,False,False,spea2,0.19828,0.18672,5.83114,0.19355,0.18431,4.76964,0.55688
+eff0.8_biaya-rata_need-prop,0.8,False,True,spea2,0.1736,0.16499,4.95969,0.17699,0.17388,1.75584,0.7244
+eff0.8_biaya-het_need-rata,0.8,True,False,spea2,0.22841,0.21459,6.05143,0.20028,0.19657,1.85539,0.48885
+eff0.8_biaya-het_need-prop,0.8,True,True,spea2,0.16068,0.15493,3.57929,0.16121,0.16673,-3.42448,0.7551
